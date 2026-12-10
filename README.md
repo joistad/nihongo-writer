@@ -8,7 +8,7 @@ A web browser is enough to make the deck. Install Anki when you are ready to stu
 
 **Open the page:** https://joistad.github.io/nihongo-writer/
 
-![The main screen with five words typed in. Each preview shows the reading, a pitch-accent label, and an English meaning, and the Download Anki Deck button is ready.](docs/main-screen.png)
+![Making a deck: the page draws 日本語 stroke by stroke, the deck gets a name, five words go in, the previews fill in with readings, pitch-accent labels and meanings, and Download Anki Deck builds the file.](docs/demo.gif)
 
 ## What you get
 
