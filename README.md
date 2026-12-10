@@ -47,7 +47,7 @@ Writing practice covers hiragana, katakana, and the 2,136 everyday kanji taught 
 
 If a word is missing from the built-in dictionary, the card still downloads. The reading is filled in from the individual characters when that is possible.
 
-## A few choices, all optional
+## Optional choices
 
 **Spoken audio.** Open “Want to add word audio?” and paste a [Google Cloud speech key](https://console.cloud.google.com/apis/library/texttospeech.googleapis.com). Pick a male or female voice. The page notes that this is free for small decks. The key stays saved in your browser. Leave this closed if you only want the writing cards. Audio for a very long list is slower, because each word is spoken one at a time.
 
